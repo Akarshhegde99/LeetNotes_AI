@@ -1,0 +1,38 @@
+# Backend
+backend/target/
+backend/*.jar
+backend/*.war
+backend/.env
+backend/*.env.local
+
+# Extension
+extension/node_modules/
+extension/dist/
+extension/.env
+extension/.env.local
+extension/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.trace
+
+# Tests (if added later)
+backend/src/test/
+
+# Misc
+*.swp
+*~
+.attach_pid*
+.session
