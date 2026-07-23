@@ -200,7 +200,3 @@ After deployment, update the `API_URL` in `extension/src/api/api.ts` to point to
 - **AI**: Groq API (Llama 3.3 70B)
 - **Extension**: Chrome Manifest V3
 - **Deployment**: Render (backend), Chrome Developer Mode (extension)
-
-## License
-
-MIT
